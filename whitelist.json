@@ -1,9 +1,10 @@
 {
   "version": 1,
-  "issued": 1798405555,
+  "issued": 1798408162,
   "devices": [
     "00000-00000-0000",
-    "1075bd8dc08a00"
+    "1075bd8dc08a00",
+    "109f4c11042a00"
   ],
-  "signature": "yfjDOGmMF5ONseHOJgg4Ye7U/k2M6Jkjnk0pOvOXPWV/0A0qvOuYr7s2ENmdfmAvpQ847pwsFQKhCK+ECgL3xy5Pwsf291qYc5DEuj2OogzlTzhAElIXfe2Mj4GPoXRHo9xUwMiJ+BeGjZcFwCmHe5s6KJYdintR1Ff//dtkAtg0KonpPOOyiyxu8VxSBoFKSpGFG/K5eRtnLpPUrSMN+Iq8TYUD3Oigrb+ZEt7D5o7Nioy/QdWgo8BsiqA+CDYMF9RW+qOfTjnLzIvXpDtwbzw1AL3COfj4t5toRMNizymOXNIELXxYStoZtWqzT0N95Bg885j8cNfJwxZiKiGDFw=="
+  "signature": "Jl0k65K/gwsKoblQIIz5s32TdcoUcElh4Toq8wYYImh90hXOCO3iordbiyyFZwEFEaI2wWOski/ZohWRFrcb4gMnXUVqDzbXPvIYpcXK11qR/PTMhAwnh2L7KbYH5vzT+EiqxRwjDS3y3BoMH+weU7eb0sQOX3a34vSoKzdFPGI7IBTrYFDnhsvjFFJ/8PmOBF2EGLJ/+aJaewfykF96vM3Mni2RgYyZFBWc2nB2yDcpfEHGx3RWaqUYtIys212TK/AxnSWqV/05Eif9x6zixGZ6u+XwOps77bVIlIwSzoMRWJxlPVxVdLR15u50Kor0VDaXg9VQfQPAL9T/MN4JdQ=="
 }
